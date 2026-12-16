@@ -431,3 +431,25 @@ node ./node_modules/vite/bin/vite.js build
 - **Independent Verification**: `[Explain the reproduction and re-test results]`
 - **Final Outcome**: `[Summarize the outcome]`
 
+1. Application Screenshots – screenshots of your actual SeatMate application.
+2. CodeZero Evidence – screenshots showing your five CodeZero activities.
+SeatMate/
+├── client/
+├── server/
+├── screenshots/
+│   ├── home-page.png
+│   ├── events-page.png
+│   ├── event-details.png
+│   ├── seat-selection.png
+│   ├── booking-confirmation.png
+│   ├── my-bookings.png
+│   └── admin-dashboard.png
+│
+├── CodeZero Evidence/
+│   ├── 01-architecture-analysis.png
+│   ├── 02-backend-code-review.png
+│   ├── 03-security-review.png
+│   ├── 04-test-coverage-analysis.png
+│   └── 05-github-readiness-review.png
+│
+└── README.md
