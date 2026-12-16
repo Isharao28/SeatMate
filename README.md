@@ -473,10 +473,4 @@ CodeZero was used during the development and review of SeatMate to understand th
 
 ### Evidence
 
-Screenshots of the CodeZero activities are available in the [`CodeZero Evidence`](CodeZero%20Evidence/) folder.
-
-- [Architecture Analysis](CodeZero%20Evidence/01-architecture-analysis.png)
-- [Backend Code Review](CodeZero%20Evidence/02-backend-code-review.png)
-- [Security Review](CodeZero%20Evidence/03-security-review.png)
-- [Test Coverage Analysis](CodeZero%20Evidence/04-test-coverage-analysis.png)
-- [GitHub Readiness Review](CodeZero%20Evidence/05-github-readiness-review.png)
+Screenshots documenting the five CodeZero activities are included in the repository under the `CodeZero Evidence` folder.
