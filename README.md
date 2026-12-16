@@ -433,6 +433,9 @@ node ./node_modules/vite/bin/vite.js build
 
 1. Application Screenshots – screenshots of your actual SeatMate application.
 2. CodeZero Evidence – screenshots showing your five CodeZero activities.
+
+
+
 SeatMate/
 ├── client/
 ├── server/
@@ -453,3 +456,27 @@ SeatMate/
 │   └── 05-github-readiness-review.png
 │
 └── README.md
+
+## CodeZero Usage and Evidence
+
+CodeZero was used during the development and review of SeatMate to understand the codebase, analyse its architecture, review security practices, evaluate test coverage, and assess GitHub submission readiness.
+
+### Documented CodeZero Activities
+
+| No. | Activity | Purpose |
+|---|---|---|
+| 1 | Architecture Analysis | Understand frontend, backend, database and real-time communication. |
+| 2 | Backend Code Review | Examine routes, controllers, models and middleware. |
+| 3 | Security Review | Review authentication, authorization and data protection. |
+| 4 | Test Coverage Analysis | Identify existing test coverage and missing edge cases. |
+| 5 | GitHub Readiness Review | Evaluate documentation, folder structure and repository readiness. |
+
+### Evidence
+
+Screenshots of the CodeZero activities are available in the [`CodeZero Evidence`](CodeZero%20Evidence/) folder.
+
+- [Architecture Analysis](CodeZero%20Evidence/01-architecture-analysis.png)
+- [Backend Code Review](CodeZero%20Evidence/02-backend-code-review.png)
+- [Security Review](CodeZero%20Evidence/03-security-review.png)
+- [Test Coverage Analysis](CodeZero%20Evidence/04-test-coverage-analysis.png)
+- [GitHub Readiness Review](CodeZero%20Evidence/05-github-readiness-review.png)
