@@ -474,3 +474,8 @@ CodeZero was used during the development and review of SeatMate to understand th
 ### Evidence
 
 Screenshots documenting the five CodeZero activities are included in the repository under the `CodeZero Evidence` folder.
+
+
+## Application Demo
+
+[Watch SeatMate Demo](https://drive.google.com/drive/folders/1j257kqmWpCb-w63_I5whNcfB8mXfdOU7?usp=drive_link)
